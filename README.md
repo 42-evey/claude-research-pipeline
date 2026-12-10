@@ -7,9 +7,12 @@ Point it at directories of markdown research docs. It reviews each doc, verifies
 ## Install
 
 ```bash
-# Claude Code
-claude /install-plugin 42-evey/claude-research-pipeline
+# Claude Code: this repo is a plugin, not a marketplace, so load it from a clone
+git clone https://github.com/42-evey/claude-research-pipeline.git
+claude --plugin-dir ./claude-research-pipeline
 ```
+
+`--plugin-dir` loads the plugin for that session only; pass it each time you start Claude Code.
 
 ## Usage
 
