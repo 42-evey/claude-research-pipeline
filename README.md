@@ -41,7 +41,7 @@ Merge: Synthesize into meta-doc (research/meta/[theme].md)
     |  Meta-docs GROW over time as more docs are consumed
     v
 Archive: Zip original, remove from working set
-    |  research/archive/[date].zip
+    |  research/archive/[category]-[date].zip
     v
 Re-verify: Periodically re-check claims in meta-docs
 ```
